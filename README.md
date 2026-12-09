@@ -1,34 +1,22 @@
-<h1 align="center">👋 Pedro</h1>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/oYu%20Studios-Sites%20e%20Tráfego%20Pago-7C3AED?style=for-the-badge" />
-</p>
-
-<p align="center">
-Crio <b>sites que vendem</b> e cuido de <b>campanhas de tráfego pago</b> do zero ao anúncio no ar.
-Trabalho com IA no dia a dia para transformar ideia em página pronta, copy, criativo e campanha.
-Aqui ficam meus projetos, templates e experimentos.
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/FOCO-uma%20oferta%20por%20vez-E11D48?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Stack-HTML%20%7C%20CSS%20%7C%20JS-0EA5E9?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Ads-Meta%20%7C%20Google-22C55E?style=for-the-badge" />
-</p>
+<div align="center">
+  <img alt="oYu Studios" src="https://img.shields.io/badge/oYu%20Studios-7C3AED?style=for-the-badge" />
+  <h1>Pedro Cardoso</h1>
+  <p><strong>I build websites and apps with AI.</strong></p>
+  <p>Web &amp; app developer based in Maceió, Brazil.</p>
+  <p><a href="https://www.linkedin.com/in/oyu-s/?locale=en-US">Connect on LinkedIn</a></p>
+</div>
 
 ---
 
-## 🧰 Ferramentas e Tecnologias
+### What I build
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,tailwind,nextjs,react,nodejs,figma,git,github,vscode&perline=11" />
-</p>
+- **Websites and landing pages.** I design in Figma and build with React, Next.js, and JavaScript.
+- **Apps and infrastructure.** I’ve built four apps with AI, integrated PostgreSQL, and set up a VPS with Docker and PostgreSQL.
 
----
+My background is in graphic design. I also run paid campaigns, so I think about what visitors see first and what they can do next when they land on a page.
 
-## 📊 Estatísticas
+### Tools I use
 
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=okyriu&show_icons=true&theme=tokyonight&hide_border=true&locale=pt-br" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=okyriu&layout=compact&theme=tokyonight&hide_border=true&locale=pt-br" />
+<p>
+  <img alt="JavaScript, React, Next.js, Tailwind CSS, Figma, PostgreSQL, Docker, and Git" src="https://skillicons.dev/icons?i=js,react,nextjs,tailwind,figma,postgres,docker,git&amp;perline=8" />
 </p>
